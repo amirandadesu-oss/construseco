@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
       let value = 0;
       const timer = setInterval(() => {
         value += 1;
-        counter.textContent = `+${value}`;
+        counter.textContent = `${value}+`;
         if (value >= 10) clearInterval(timer);
       }, 90);
     };
